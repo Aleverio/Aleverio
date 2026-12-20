@@ -135,7 +135,7 @@ $ cargo build --release --features motivation
 <!-- REPOS:START -->
 <div align="center">
 
-<a href="https://github.com/Aleverio/Arang"><img src="./assets/repo-Arang.svg" width="400" alt="Arang" /></a> <a href="https://github.com/Aleverio/lolamoni"><img src="./assets/repo-lolamoni.svg" width="400" alt="lolamoni" /></a>
+<a href="https://github.com/Aleverio/Arang"><img src="./assets/repo-Arang.svg" width="400" alt="Arang" /></a> <a href="https://github.com/Aleverio/edidctl"><img src="./assets/repo-edidctl.svg" width="400" alt="edidctl" /></a>
 
 <a href="https://github.com/Aleverio/Brest"><img src="./assets/repo-Brest.svg" width="400" alt="Brest" /></a> <a href="https://github.com/Aleverio/Winct"><img src="./assets/repo-Winct.svg" width="400" alt="Winct" /></a>
 
